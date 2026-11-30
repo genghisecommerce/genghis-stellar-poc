@@ -28,7 +28,7 @@ You need Freighter, xBull, Albedo or Hana set to **Testnet**. An empty wallet ca
 | USDC by default, XLM as the alternative, with an expiring XLM quote | The receiving account is a Genghis testnet account made for this demo | XLM and EURC accepted through a path payment that delivers USDC |
 | A payment signed in the wallet and settled on Stellar testnet | A wallet with no testnet USDC pays in XLM, converted by the Stellar DEX in the same transaction, so Genghis still receives the exact USDC amount | The real code delivered the moment the payment settles |
 | The listener: reads the Genghis account on Horizon and matches memo, asset and amount before anything is delivered | | Agent purchases through the standard x402 scheme, on Stellar and on CCTP chains |
-| | | Other cryptos through Near Intents, wrapped tokens through Axelar with Soroswap |
+| | | Other cryptos through Near Intents |
 | | | A Purchase API and a Checkout SDK for wallets and applications |
 
 ## How the payment works
